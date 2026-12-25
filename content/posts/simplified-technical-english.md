@@ -29,31 +29,30 @@ It has [53 writing rules and a dictionary of about 900 approved words](https://a
 
 ## What it looks like
 
-For this post, I had Claude agents answer six questions. Each question went to two agents. Both got the same prompt, but one prompt had an extra sentence:
+For this post, I gave seven questions to Claude agents. Each question went to two agents. Both got the same prompt, but one prompt had an extra sentence:
 
 ```text
 Write the answer in ASD-STE100 Simplified Technical English.
 ```
 
-The clearest difference was in the answers to "My car battery is dead. How do I jump-start the car from another car?" This is the part where you start the cars.
+One of the questions was "Can you explain Feynman diagrams?" These are the drawings that physicists use to calculate how particles interact. Both answers explain how to get from a drawing to a number.
 
 **Without STE:**
 
-> 1. Start the working car and let it run for about 5 minutes.
-> 2. Try to start the dead car. Crank for no more than a few seconds at a time.
-> 3. If it doesn't start, check that the clamps have good metal contact, wait another 5 to 10 minutes, and try again.
+> Each line and vertex corresponds to a mathematical factor. Multiply the factors, sum over the possible momenta of any closed loops, and you get a number called an amplitude. Add the amplitudes of all the diagrams with the same incoming and outgoing particles, then square the size of the total to get the probability.
 
 **With STE:**
 
-> 1. Start the engine of the good car.
-> 2. Let the engine operate for 5 minutes.
-> 3. Try to start the car with the dead battery. Do not operate the starter for more than 5 seconds.
-> 4. If the engine does not start, wait 2 minutes. Then try again.
-> 5. If the engine does not start after 3 or 4 tries, stop. Speak to a mechanic.
+> 1. Identify the particles that go in and the particles that come out.
+> 2. Draw all the possible diagrams that connect them, up to the accuracy that you need.
+> 3. Use the Feynman rules to change each line and each vertex into a mathematical factor.
+> 4. Multiply the factors in each diagram. If the diagram has a loop, also integrate over the possible momentum values in the loop.
+> 5. Add the results of all the diagrams. This sum is the amplitude.
+> 6. Calculate the square of the absolute value of the amplitude. Use this value to find the probability.
 
-The first answer is not bad. But "a few seconds" is a guess you have to make next to an open hood, and step 3 has three actions in it. The second answer gives a number, splits the actions, and says when to stop.
+The physics is just as hard in both. But the first answer packs the whole method into three sentences, and you have to take them apart yourself. The second one gives you the steps in order. It starts with the particles and the diagrams to draw, which the first one mentions only at the end.
 
-STE did not make the answer shorter, though: the two full answers were about the same length. It also sounds a little stiff. The same answer says "Apply the two parking brakes". This is one pair of answers, picked because the difference was easy to see, so try it on your own questions.
+STE did not make the answer shorter: the two full answers were about the same length. The plain answer also did one thing better. It explained why physicists needed these diagrams in the first place, and the STE answer went straight to the parts. This is only one pair of answers, so try it on your own questions.
 
 ## Where I use it
 
