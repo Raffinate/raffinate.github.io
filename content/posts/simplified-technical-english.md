@@ -13,7 +13,11 @@ You find it and move on, but the text stays. It is in the agent's context now, t
 
 The common fix is to ask the agent to answer shorter. "Got it. I will answer shorter now." And the next answer is shorter, but it is kind of the same. There are two ways to restart the service instead of three, and the second one is still "more robust".
 
-Now think of a mechanic next to an aircraft, with a manual open at the right page. That manual can't hide the important step in the middle. It can't say "generally more robust" either. Somebody had to work out how to write such a manual, and the result became a standard.
+Now imagine a mechanic next to an aircraft. The schedule is tight, because this plane already has a departure time. The last plane had a different problem, and the next one will have another. The mechanic switches context all day, works against the clock, and still can't make a mistake.
+
+Your day with agents is a milder version of that: many topics, little time, and a lot of text to get through before you can do the next thing. The mechanic has all of it at once, in the worst form.
+
+So how do you write for a person in that position? People have already worked on exactly this problem, because in aircraft maintenance a misread sentence can cost lives. The result is a standard.
 
 ## What it is
 
