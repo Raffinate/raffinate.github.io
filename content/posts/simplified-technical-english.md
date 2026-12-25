@@ -13,7 +13,9 @@ Then I found out that there is a whole standard for this problem. It is about pa
 
 ## What it is
 
-The standard is [ASD-STE100 Simplified Technical English](https://www.asd-ste100.org/), or STE. In the late 1970s, European airlines asked the aerospace industry for a controlled form of English, because [most airlines were not from English-speaking countries](https://asd-ste100.org/about_STE.html). The first version came out in 1986. The current one, Issue 9, is from January 2025.
+The standard is [ASD-STE100 Simplified Technical English](https://www.asd-ste100.org/), or STE. Work on it started in the late 1970s, and the first version came out in 1986. The current one, Issue 9, is from January 2025.
+
+European airlines asked for it, primarily because [most airlines were not from English-speaking countries](https://asd-ste100.org/about_STE.html). But the problem it had to solve is bigger than that: how do you convey complex information reliably, so that everyone understands it the same way? You have the same problem when an agent explains something to you.
 
 It has [53 writing rules and a dictionary of about 900 approved words](https://asd-ste100.org/about_STE.html). Some of the rules, [in short](https://en.wikipedia.org/wiki/Simplified_Technical_English):
 
