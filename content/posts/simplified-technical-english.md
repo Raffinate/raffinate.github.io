@@ -5,11 +5,15 @@ publishDate: "2026-12-25"
 tags: ["ai", "writing"]
 ---
 
-**TL;DR:** Paste this into your next agent session and compare the answers:
+## TL;DR
+
+Paste this into your next agent session and compare the answers:
 
 ```text
 Use ASD-STE100 in all replies and documents.
 ```
+
+## The problem
 
 You ask an agent how to restart a service. The answer is one command.
 
@@ -39,30 +43,23 @@ It has [53 writing rules and a dictionary of about 900 approved words](https://a
 
 ## What it looks like
 
-For this post, I gave seven questions to Claude agents. Each question went to two agents. Both got the same prompt, but one prompt had an extra sentence:
+For this post, I gave two Claude agents the same request: "Explain to me why the earth is not flat". One of them also got the prompt from the top of this post.
 
-```text
-Write the answer in ASD-STE100 Simplified Technical English.
-```
-
-One of the questions was "Can you explain Feynman diagrams?" These are the drawings that physicists use to calculate how particles interact. Both answers explain how to get from a drawing to a number.
+The answer without STE had about 510 words. The answer with STE had about 315. Both used ships, stars, time zones, eclipses and shadows as evidence. Here is how each one explained the ships.
 
 **Without STE:**
 
-> Each line and vertex corresponds to a mathematical factor. Multiply the factors, sum over the possible momenta of any closed loops, and you get a number called an amplitude. Add the amplitudes of all the diagrams with the same incoming and outgoing particles, then square the size of the total to get the probability.
+> As a ship sails away, its hull vanishes before its mast. On a flat surface it would just get smaller, and a good zoom lens would bring the whole ship back. Instead, the lower part is hidden behind the curve of the water.
 
 **With STE:**
 
-> 1. Identify the particles that go in and the particles that come out.
-> 2. Draw all the possible diagrams that connect them, up to the accuracy that you need.
-> 3. Use the Feynman rules to change each line and each vertex into a mathematical factor.
-> 4. Multiply the factors in each diagram. If the diagram has a loop, also integrate over the possible momentum values in the loop.
-> 5. Add the results of all the diagrams. This sum is the amplitude.
-> 6. Calculate the square of the absolute value of the amplitude. Use this value to find the probability.
+> When a ship moves away from you across the sea, the bottom of the ship goes out of view first. The top goes out of view last. The curve of the Earth hides the ship from the bottom up.
 
-The physics is just as hard in both. But the first answer packs the whole method into three sentences, and you have to take them apart yourself. The second one gives you the steps in order. It starts with the particles and the diagrams to draw, which the first one mentions only at the end.
+The first one stops halfway to argue about a zoom lens. The second one says what you see, and then why you see it.
 
-STE did not make the answer shorter: the two full answers were about the same length. The plain answer also did one thing better. It explained why physicists needed these diagrams in the first place, and the STE answer went straight to the parts. This is only one pair of answers, so try it on your own questions.
+The endings are different too. The plain answer finishes with a speech: "No single observation has to carry the whole argument." The STE answer finishes with a fact: the Earth is about 43 km wider at the equator than from pole to pole.
+
+You do lose something. The plain answer explained how Eratosthenes calculated the size of the Earth from the angle of a shadow. The STE answer only said that he did it. And STE doesn't always make the text shorter: I tried other questions too, and some pairs of answers had about the same length.
 
 ## Where I use it
 
