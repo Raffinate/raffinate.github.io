@@ -35,6 +35,8 @@ const post = defineCollection({
 				.optional()
 				.transform((str) => (str ? new Date(str) : undefined)),
 			pinned: z.boolean().default(false),
+			// Show a table of contents above the post
+			toc: z.boolean().default(false),
 		}),
 });
 
