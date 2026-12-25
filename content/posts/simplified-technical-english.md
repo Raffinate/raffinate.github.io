@@ -1,15 +1,19 @@
 ---
 title: "You should ask your AI agent to use STE100"
-description: "Aircraft maintenance manuals have a writing standard that leaves little room for misunderstanding. It also works on wordy AI agents."
+description: "Aircraft maintenance manuals have a writing standard that leaves little room for misunderstanding. It also helps with bloated answers from AI agents."
 publishDate: "2026-12-25"
 tags: ["ai", "writing"]
 ---
 
-You ask an agent a simple question. You get a page of sloppy text, and the answer is somewhere inside it.
+You ask an agent how to restart a service. The answer is one command.
 
-Agents can do a lot, and writing documents and answering questions is a big part of it. That is why this is so frustrating. The usual fix is to add "write shorter" to the prompt.
+What you get starts with how the service works. Then come three ways to restart it, a table that compares them, and a remark that the second one is "generally more robust". The command is somewhere in the middle, between two warnings about a setup you don't have.
 
-Then I found out that there is a whole standard for this problem. It is about passing critical information from people who know a subject to people who don't, in a field where a misunderstanding is not acceptable: aircraft maintenance.
+You find it and move on, but the text stays. It is in the agent's context now, together with every detail you didn't ask for and every opinion that looked like a fact. The next answer builds on it. Ten questions later, the agent is working from a pile of text that nobody needed.
+
+"Write shorter" only fixes the length. The structure is still poor, and "more robust" is still in there.
+
+Now think of a mechanic next to an aircraft, with a manual open at the right page. That manual can't hide the important step in the middle. It can't say "generally more robust" either. Somebody had to work out how to write such a manual, and the result became a standard.
 
 ## What it is
 
