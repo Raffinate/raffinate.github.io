@@ -1,5 +1,5 @@
 ---
-title: "Ask your AI agent for Simplified Technical English"
+title: "You should ask your AI agent to use STE100"
 description: "Aircraft maintenance manuals have a writing standard that leaves little room for misunderstanding. It also works on wordy AI agents."
 publishDate: "2026-12-25"
 tags: ["ai", "writing"]
