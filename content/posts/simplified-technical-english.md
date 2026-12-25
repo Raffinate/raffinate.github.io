@@ -43,23 +43,27 @@ It has [53 writing rules and a dictionary of about 900 approved words](https://a
 
 ## What it looks like
 
-For this post, I gave two Claude agents the same request: "Explain to me why the earth is not flat". One of them also got the prompt from the top of this post.
+For this post, I gave two Claude agents the same request: "Explain to me how google search works". One of them also got the prompt from the top of this post.
 
-The answer without STE had about 510 words. The answer with STE had about 315. Both used ships, stars, time zones, eclipses and shadows as evidence. Here is how each one explained the ships. Both full answers are in the [appendix](#appendix-the-full-answers).
+Here is how each one explained the first stage, where Google finds pages. Both full answers are in the [appendix](#appendix-the-full-answers).
 
 **Without STE:**
 
-> As a ship sails away, its hull vanishes before its mast. On a flat surface it would just get smaller, and a good zoom lens would bring the whole ship back. Instead, the lower part is hidden behind the curve of the water.
+> Automated programs called crawlers (Google's is Googlebot) visit web pages and follow the links on them to discover more pages. Site owners can also submit a list of their pages, called a sitemap. Popular or often-updated pages get revisited more frequently. Some pages are never crawled because they're behind a login, blocked by the site owner, or not linked from anywhere.
 
 **With STE:**
 
-> When a ship moves away from you across the sea, the bottom of the ship goes out of view first. The top goes out of view last. The curve of the Earth hides the ship from the bottom up.
+> - A program with the name Googlebot reads web pages.
+> - Googlebot follows the links on each page to find new pages.
+> - Site owners can also send Google a list of their pages. This list is a sitemap.
+> - Googlebot goes back to known pages to find changes.
+> - A site owner can tell Googlebot not to read some pages.
 
-The first one stops halfway to argue about a zoom lens. The second one says what you see, and then why you see it.
+The content is mostly the same. The difference is how you read it. In the first answer, you have to go through the whole paragraph to find the one thing you need. In the second, each fact has its own line, and most lines start with who does the action. You can scan it.
 
-The endings are different too. The plain answer finishes with a speech: "No single observation has to carry the whole argument." The STE answer finishes with a fact: the Earth is about 43 km wider at the equator than from pole to pole.
+STE did not make this answer shorter. Both full answers have about 470 to 480 words. Sometimes it does: when I asked why the earth is not flat, the answer went from about 510 words to 315.
 
-You do lose something. The plain answer explained how Eratosthenes calculated the size of the Earth from the angle of a shadow. The STE answer only said that he did it. And STE doesn't always make the text shorter: I tried other questions too, and some pairs of answers had about the same length.
+You can also lose some detail. The plain answer says that pages behind a login, or without any links to them, are never crawled. The STE answer leaves that out.
 
 ## Where I use it
 
@@ -82,59 +86,95 @@ Start with the prompt from the top of this post. If you like the result, put it 
 
 ## Appendix: the full answers
 
-Both answers to "Explain to me why the earth is not flat", exactly as the agents wrote them.
+Both answers to "Explain to me how google search works", exactly as the agents wrote them.
 
 ### Without STE
 
-The Earth is a sphere, very slightly flattened at the poles. We know this from several independent kinds of evidence, and many of them you can check yourself.
+Google Search works in three stages: it finds pages, stores what it learns about them, and then picks the best ones when you search. The first two happen ahead of time, which is why results come back in under a second. You're searching Google's saved index of the web, not the live web.
 
-**Things you can observe**
+**1. Crawling: finding pages**
 
-- **Ships and skylines disappear from the bottom up.** As a ship sails away, its hull vanishes before its mast. On a flat surface it would just get smaller, and a good zoom lens would bring the whole ship back. Instead, the lower part is hidden behind the curve of the water.
-- **The stars change as you travel.** Go north and the North Star climbs higher in the sky. Go far enough south and it drops below the horizon, while constellations such as the Southern Cross appear. On a flat Earth, everyone would see essentially the same stars.
-- **Time zones exist.** When it is noon in London, it is night in parts of the Pacific. A sun shining over a flat plane would be visible from everywhere at once.
-- **Lunar eclipses show a round shadow.** During a lunar eclipse, the Earth's shadow falls on the Moon, and its edge is always curved. A disc would sometimes cast an oval or a thin line. Only a sphere casts a round shadow from every angle.
+Automated programs called crawlers (Google's is Googlebot) visit web pages and follow the links on them to discover more pages. Site owners can also submit a list of their pages, called a sitemap. Popular or often-updated pages get revisited more frequently. Some pages are never crawled because they're behind a login, blocked by the site owner, or not linked from anywhere.
 
-**A measurement from over 2,000 years ago**
+**2. Indexing: understanding and storing them**
 
-Around 240 BC, Eratosthenes knew that at noon on the summer solstice the Sun was directly overhead in Syene, Egypt. In Alexandria, to the north, vertical objects cast a shadow at the same moment, at an angle of about 7 degrees. That is roughly 1/50 of a circle, so he multiplied the distance between the cities by 50 and got a circumference close to the real value of about 40,000 km.
+Google analyzes each page's text, images, and video to work out what it's about, what language it's in, and how fresh it is. When several pages are near-identical, it usually picks one as the main version. The results go into the index, which works like the one at the back of a book: for each word, it records which pages contain it. Not every crawled page gets indexed.
 
-Two cities alone could also be explained by a small, nearby sun over a flat Earth. But if you measure from many places, the angles only fit a sphere lit by a very distant Sun.
+**3. Serving: answering your search**
 
-**Modern evidence**
+When you type a query, Google first interprets what you mean. It corrects spelling, recognizes synonyms, and guesses your intent. "Pizza", for example, probably means you want a restaurant nearby. It then pulls matching pages from the index and ranks them using many signals, including:
 
-- People have sailed, flown and orbited around the Earth in many directions, including over the poles.
-- Direct flights between southern cities, such as Sydney and Santiago, take about 12 to 14 hours. On the usual flat-Earth map, that distance would be far too long for the aircraft to cover in that time.
-- Satellites, GPS and photographs from many countries and private companies all agree on the shape.
+- **Relevance:** how well the page matches the meaning of your query, not just the exact words.
+- **Quality:** whether the page seems reliable and useful. Links from other respected sites are one clue. This was Google's original big idea, called PageRank.
+- **Freshness:** this matters a lot for news, and much less for something like a recipe.
+- **Usability:** for example, whether the page loads quickly and works on a phone.
+- **Context:** your location, language, and sometimes your past activity.
 
-**Why it is round**
+**What you see on the page**
 
-Gravity pulls matter toward a common centre. Once an object is massive enough, its own gravity overcomes the strength of rock and pulls it into a ball, which is why large planets and moons are round. The Earth's spin makes it bulge slightly at the equator, so its diameter there is about 43 km greater than from pole to pole.
+Besides the regular links, you may see maps, images, short extracts from pages, or AI-generated summaries. The summaries can be wrong, so check the sources for anything important.
 
-**Why it looks flat**
+Ads are a separate system. Advertisers bid to appear for certain searches, and placement depends on the bid as well as the ad's quality and relevance. Ads are labeled, and Google says paying for them doesn't improve a site's position in the regular results.
 
-The Earth is huge compared with us. Over one kilometre, the surface drops only about 8 cm from a straight line, far too little to notice from the ground.
+**An example**
 
-No single observation has to carry the whole argument. The strongest reason is that all of these facts fit one simple shape, and no flat model explains them all together.
+If you search "how to fix a leaky tap", Google recognizes that you want instructions, and that "tap" and "faucet" mean the same thing here. It finds matching pages in its index, ranks the clearest and most trustworthy guides near the top, and may add videos because they're useful for repairs.
+
+The exact ranking formula is secret and changes constantly, partly to improve results and partly to stop people from gaming it.
 
 ### With STE
 
-The Earth is not flat. It is almost a sphere. Gravity pulls all of its material toward the center, and this makes a large object round.
+Google Search does its work in three stages: crawl, index, and serve. The first two stages occur before you do a search. Thus, Google does not search the live web when you type a query. It searches its own stored copy of the data.
 
-These observations show the shape of the Earth:
+**1. Crawl: Google finds pages**
 
-1. **Ships:** When a ship moves away from you across the sea, the bottom of the ship goes out of view first. The top goes out of view last. The curve of the Earth hides the ship from the bottom up.
+- A program with the name Googlebot reads web pages.
+- Googlebot follows the links on each page to find new pages.
+- Site owners can also send Google a list of their pages. This list is a sitemap.
+- Googlebot goes back to known pages to find changes.
+- A site owner can tell Googlebot not to read some pages.
 
-2. **Lunar eclipses:** During a lunar eclipse, the Earth puts its shadow on the Moon. The edge of the shadow is always a part of a circle. Only a sphere makes a round shadow from all directions.
+**2. Index: Google stores the data**
 
-3. **Stars:** When you travel south, new stars come into view above the southern horizon. The northern stars move lower in the sky. On a flat Earth, all persons would see the same stars.
+- Google examines the text, the images, and the videos on each page.
+- It finds the subject, the language, and the age of the page.
+- If many pages have almost the same content, Google selects one primary page.
+- Google keeps the data in a very large database. This database is the index.
 
-4. **Time zones:** When it is day in one country, it is night in a different country. On a flat Earth, the Sun would be above the horizon for all persons at the same time.
+The index is similar to the index at the back of a book. For each word, it shows the pages that contain that word. This is why a search is fast.
 
-5. **Shadows:** At noon on the same day, vertical sticks in two distant cities have shadows of different lengths. More than 2,000 years ago, Eratosthenes used this difference to calculate the size of the Earth.
+Google does not put all pages in the index. For example, it can ignore a page that has low quality.
 
-6. **Travel and photographs:** Ships and aircraft travel around the Earth. Photographs from space show a round Earth from many directions.
+**3. Serve: Google shows the results**
 
-**Why the Earth looks flat:** The Earth is very large, and you see only a small part of it. Its radius is approximately 6,370 km. Across a distance of 1 km, the surface curves down by only approximately 8 cm. Your eyes cannot see such a small curve.
+When you type a query, Google does these steps in less than one second:
 
-**Note:** The Earth is not a perfect sphere. It turns, and this makes it slightly wider at the equator. The diameter at the equator is approximately 43 km larger than the diameter from pole to pole.
+1. It finds the meaning of your query. It corrects spelling errors and identifies synonyms.
+2. It gets the applicable pages from the index.
+3. It gives each page a rank.
+4. It shows the results in the sequence of their rank.
+
+**How Google calculates the rank**
+
+Google uses many signals. These are the most important types:
+
+- **Relevance:** The page gives an answer to your query.
+- **Quality:** The page is reliable. Links from other good sites are one sign of quality. PageRank is the initial Google method that measures these links.
+- **Ease of use:** The page opens quickly and operates correctly on a phone.
+- **Context:** Your location, your language, and your settings can change the results. For example, the query "pizza" shows restaurants near you.
+
+Google does not publish the full formula.
+
+**Ads and AI answers**
+
+- Companies pay for ads. Google puts a label on each ad, such as "Sponsored". Payment does not increase the rank of a page in the usual results.
+- For some queries, Google also shows an answer that an AI model writes from web pages. This answer can contain errors. Read the sources if the subject is important.
+
+**Example**
+
+You type "how to repair a flat bicycle tire".
+
+1. Google already has millions of pages about bicycles in its index.
+2. It identifies that you want instructions, not a shop.
+3. It finds the pages and videos about this task.
+4. It puts the most useful and reliable results at the top.
