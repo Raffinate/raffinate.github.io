@@ -11,7 +11,7 @@ What you get starts with how the service works. Then come three ways to restart 
 
 You find it and move on, but the text stays. It is in the agent's context now, together with every detail you didn't ask for and every opinion that looked like a fact. The next answer builds on it. Ten questions later, the agent is working from a pile of text that nobody needed.
 
-"Write shorter" only fixes the length. The structure is still poor, and "more robust" is still in there.
+The common fix is to ask the agent to answer shorter. "Got it. I will answer shorter now." And the next answer is shorter, but it is kind of the same. There are two ways to restart the service instead of three, and the second one is still "more robust".
 
 Now think of a mechanic next to an aircraft, with a manual open at the right page. That manual can't hide the important step in the middle. It can't say "generally more robust" either. Somebody had to work out how to write such a manual, and the result became a standard.
 
