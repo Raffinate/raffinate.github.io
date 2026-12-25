@@ -5,6 +5,12 @@ publishDate: "2026-12-25"
 tags: ["ai", "writing"]
 ---
 
+**TL;DR:** Paste this into your next agent session and compare the answers:
+
+```text
+Use ASD-STE100 in all replies and documents.
+```
+
 You ask an agent how to restart a service. The answer is one command.
 
 What you get starts with how the service works. Then come three ways to restart it, a table that compares them, and a remark that the second one is "generally more robust". The command is somewhere in the middle, between two warnings about a setup you don't have.
@@ -75,4 +81,4 @@ Everything got better, except text that has to convey emotion. Don't use STE for
 
 ## Try it
 
-Add the sentence above to your prompt, or to the instructions file your agent reads. An agent's text is not certified STE, and the prompt does not replace the standard. If you want the real rules, [the standard is free](https://www.asd-ste100.org/STE_downloads.html).
+Start with the prompt from the top of this post. If you like the result, put it in the instructions file your agent reads, so that you don't have to repeat it. An agent's text is not certified STE, and the prompt does not replace the standard. If you want the real rules, [the standard is free](https://www.asd-ste100.org/STE_downloads.html).
